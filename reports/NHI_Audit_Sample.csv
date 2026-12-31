@@ -1,0 +1,5 @@
+"Name","SamAccountName","Enabled","OwnerStatus","PasswordAgeDays","PasswordNeverExpires","LastLogonDate","DaysSinceLogon","SPNStatus","PrivilegedGroups","Findings"
+"Northstar Application Service","svc_nhi_app01","True","Owner account disabled","0","False",,,"No SPNs configured","","Documented owner account is disabled; No logon recorded - review usage"
+"Northstar Database Service","svc_nhi_db01","True","Owner account disabled","0","False",,,"No SPNs configured","","Documented owner account is disabled; No logon recorded - review usage"
+"Northstar Scheduled Task Service","svc_nhi_task01","True","Owner account disabled","0","False",,,"No SPNs configured","","Documented owner account is disabled; No logon recorded - review usage"
+"Northstar Legacy Integration Service","svc_nhi_legacy01","False","Owner account disabled",,"False",,,"No SPNs configured","","Documented owner account is disabled; Account disabled - review lifecycle status; No password set"
